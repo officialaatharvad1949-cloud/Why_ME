@@ -167,6 +167,16 @@ function WhyMe() {
             alt= "Anime animation"
             className="w-full h-full object-cover"
             />
+            <p className="text-slate-400 mt-4 max-w-2xl leading-relaxed">
+
+
+                ummmm Maki Zenin kitni cute hai 
+            </p>
+            <img
+            src="/gifs/maki.gif"
+            alt= "Anime animation"
+            className="w-full h-full object-cover"
+            />
         </div>
 
       </div>
